@@ -1,0 +1,8 @@
+services:
+  php:
+    image: php:8.2-apache
+    container_name: webserver5
+    ports:
+      - "8855:80"
+    volumes:
+      - .:/var/www/html/
